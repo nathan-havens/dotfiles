@@ -1,0 +1,25 @@
+os
+host
+kernel
+uptime
+packages
+shell
+# display
+# wm
+# displaymanager
+# theme
+# icons
+# font
+# cursor
+terminal
+# cpu
+# gpu
+memory
+swap
+disk
+ip
+battery
+# locale
+colors
+
+box=1
