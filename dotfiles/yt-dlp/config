@@ -1,5 +1,0 @@
-# output to /home/fish/yt-dlp/
--o ~/Videos/%(title)s.%(ext)s
-
-# add the thumbnail
---embed-thumbnail
